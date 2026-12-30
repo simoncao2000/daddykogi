@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "oxc", "react", "jsx-a11y"],
+  "categories": { "correctness": "error" },
+  "rules": {
+    "react/rules-of-hooks": "error",
+    // Two effects list a value they do not read, to run again when it changes.
+    "react/exhaustive-effect-dependencies": "off",
+    // These reject valid markup here: a scrolling list that takes focus, tabs with arrow keys, a live region, a star rating.
+    "jsx-a11y/no-noninteractive-tabindex": "off",
+    "jsx-a11y/interactive-supports-focus": "off",
+    "jsx-a11y/prefer-tag-over-role": "off",
+    "jsx-a11y/img-redundant-alt": "off"
+  }
+}
